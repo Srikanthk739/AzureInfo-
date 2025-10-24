@@ -1,0 +1,6 @@
+# Ignore state file
+**/*.tfstate
+**/*.tfstate.*
+
+**/.terraform/*
+**/.terraform.*
